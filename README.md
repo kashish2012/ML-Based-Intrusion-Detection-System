@@ -257,14 +257,6 @@ For real use, download from: [NSL-KDD Dataset](https://www.unb.ca/cic/datasets/n
 
 ---
 
-## 👤 Author
-
-**[Your Name]**  
-Cybersecurity Intern  
-GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-
----
-
 ## 📄 License
 
 This project is for educational purposes as part of a Cybersecurity Internship.
