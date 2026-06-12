@@ -1,0 +1,21 @@
+IDS MODEL EVALUATION REPORT
+========================================
+
+Model: Random Forest
+  Accuracy : 100.00%
+  Precision: 100.00%
+  Recall   : 100.00%
+  F1-Score : 100.00%
+
+Model: Decision Tree
+  Accuracy : 100.00%
+  Precision: 100.00%
+  Recall   : 100.00%
+  F1-Score : 100.00%
+
+Model: Neural Network
+  Accuracy : 99.94%
+  Precision: 99.94%
+  Recall   : 99.94%
+  F1-Score : 99.94%
+
