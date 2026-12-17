@@ -93,8 +93,8 @@ IDS_ML_Project/
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/IDS_ML_Project.git
-cd IDS_ML_Project
+git clone https://github.com/kashish2012/ML-Based-Intrusion-Detection-System.git
+cd ML-Based-Intrusion-Detection-System
 ```
 
 ### Step 2: Create a Virtual Environment
